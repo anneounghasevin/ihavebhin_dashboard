@@ -1,5 +1,7 @@
 # 인스타 운영 도우미 — @ihavebhin
 
+바로 보기: https://ihavebhindashboard-aguk7q3djazzoa8tkryfrp.streamlit.app/
+
 비즈니스 의사결정을 위한 빅데이터와 데이터 시각화(2026-2) 기말 개인 프로젝트(학번 2316024)의 대시보드다.
 인스타 부계정의 45초 vs 15초 A/B 실험과 릴스 39개의 시청 지표로 다음 영상·실험을 정하는 데 쓴다.
 
